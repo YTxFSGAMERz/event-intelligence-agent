@@ -1,0 +1,104 @@
+# Event Intelligence Agent — Global community and event source directory
+# Updated: 2026-12-27
+# Discovery catalogue ONLY; not a polling configuration. Keep separate from sources.txt.
+# Format: category | name | URL
+# Links identify discovery portals or communities, not verified free events.
+# Check each organizer's current event availability, eligibility, fees, date,
+# timezone, funding, and format. Respect access terms, robots.txt and rate limits.
+# Never add blanket crawling of every chapter to the scheduled scanner.
+GENERAL | Luma | https://luma.com/discover
+GENERAL | Meetup | https://www.meetup.com/find/
+GENERAL | Eventbrite | https://www.eventbrite.com/
+GENERAL | Sessionize user groups | https://sessionize.com/user-groups/
+GENERAL | dev.events | https://dev.events/
+GENERAL | Confs.tech | https://confs.tech/
+GENERAL | IT EventsBook | https://iteventsbook.com/events/
+GENERAL | 10times | https://10times.com/
+GENERAL | EventsEye | https://www.eventseye.com/
+GENERAL | AUMA | https://www.auma.de/en/find-your-fair/
+GENERAL | AllEvents | https://allevents.in/
+GENERAL | Humanitix | https://humanitix.com/
+HACKATHONS | Devpost | https://devpost.com/hackathons
+HACKATHONS | Major League Hacking | https://www.mlh.com/seasons/2027/events
+HACKATHONS | Devfolio | https://devfolio.co/hackathons
+HACKATHONS | Unstop | https://unstop.com/
+HACKATHONS | HackerEarth | https://www.hackerearth.com/challenges/
+HACKATHONS | lablab.ai | https://lablab.ai/
+HACKATHONS | Kaggle | https://www.kaggle.com/competitions
+HACKATHONS | Zindi | https://zindi.africa/
+HACKATHONS | Hackster | https://www.hackster.io/contests
+HACKATHONS | element14 | https://community.element14.com/
+HACKATHONS | CTFtime | https://ctftime.org/
+HACKATHONS | DEV Challenges | https://dev.to/challenges
+HACKATHONS | Hack2skill | https://hack2skill.com/
+AI_DATA | Global AI Community | https://globalai.community/
+AI_DATA | Hugging Face | https://huggingface.co/
+AI_DATA | AI Tinkerers | https://aitinkerers.org/
+AI_DATA | MLOps Community | https://mlops.community/
+AI_DATA | DataTalks.Club | https://datatalks.club/
+AI_DATA | PyData | https://pydata.org/
+AI_DATA | ITU AI for Good | https://aiforgood.itu.int/
+AI_DATA | LangChain | https://www.langchain.com/
+AI_DATA | PyTorch Foundation | https://pytorch.org/
+AI_DATA | NVIDIA Developer Community | https://developer.nvidia.com/community
+CLOUD_DEV | Google Developer Groups | https://gdg.community.dev/
+CLOUD_DEV | Google Developer Events | https://developers.google.com/events/
+CLOUD_DEV | AWS User Groups | https://builder.aws.com/community/user-groups
+CLOUD_DEV | AWS Events | https://aws.amazon.com/events/
+CLOUD_DEV | Microsoft Reactor | https://developer.microsoft.com/en-us/reactor/
+CLOUD_DEV | Microsoft Developer Events | https://developer.microsoft.com/en-us/events
+CLOUD_DEV | CNCF Community | https://ocgroups.dev/cncf
+CLOUD_DEV | Linux Foundation | https://events.linuxfoundation.org/
+CLOUD_DEV | IBM TechXchange | https://community.ibm.com/community/user/events/calendar
+CLOUD_DEV | Oracle Developer Events | https://www.oracle.com/developer/events/
+CLOUD_DEV | GitHub Community | https://github.com/orgs/community/discussions
+CLOUD_DEV | GitTogethers | https://www.meetup.com/github/
+CLOUD_DEV | Atlassian Community | https://ace.atlassian.com/
+CLOUD_DEV | Salesforce Trailblazer Community | https://trailblazercommunitygroups.com/
+SECURITY | OWASP Chapters | https://owasp.org/chapters/
+SECURITY | Security BSides | https://bsides.org/
+SECURITY | SANS Free Events | https://www.sans.org/free-cybersecurity-events
+SECURITY | Cloud Security Alliance | https://cloudsecurityalliance.org/events/
+SECURITY | ISC2 Webinars | https://www.isc2.org/professional-development/webinars
+SECURITY | ISACA | https://www.isaca.org/training-and-events
+SECURITY | DEF CON Groups | https://defcongroups.org/
+SECURITY | OpenSSF | https://openssf.org/getinvolved/
+SECURITY | Tor Project Community | https://community.torproject.org/
+SECURITY | TryHackMe | https://tryhackme.com/
+SECURITY | Hack The Box | https://www.hackthebox.com/
+OPEN_SOURCE | FOSSASIA | https://fossasia.org/
+OPEN_SOURCE | FOSDEM | https://fosdem.org/
+OPEN_SOURCE | Apache Local Community | https://community.apache.org/alc/
+OPEN_SOURCE | Python Events | https://www.python.org/events/
+OPEN_SOURCE | Rust Community | https://rust-lang.org/community/
+OPEN_SOURCE | OSGeo | https://www.osgeo.org/
+OPEN_SOURCE | OpenStreetMap | https://www.openstreetmap.org/
+OPEN_SOURCE | Eclipse Foundation | https://www.eclipse.org/
+OPEN_SOURCE | Open Source Initiative | https://opensource.org/
+OPEN_SOURCE | Google Summer of Code | https://summerofcode.withgoogle.com/
+OPEN_SOURCE | LFX Mentorship | https://mentorship.lfx.linuxfoundation.org/
+RESEARCH | IEEE Conferences | https://www.ieee.org/conferences/
+RESEARCH | ACM Conferences | https://www.acm.org/conferences
+RESEARCH | ACM TechTalks | https://learning.acm.org/techtalks
+RESEARCH | USENIX | https://www.usenix.org/conferences
+RESEARCH | Internet Society | https://www.internetsociety.org/
+STARTUPS | eChai Ventures | https://echai.ventures/events
+STARTUPS | Startup Grind | https://www.startupgrind.com/
+STARTUPS | Techstars Startup Weekend | https://www.techstars.com/communities/startup-weekend
+STARTUPS | TiE | https://tie.org/
+STARTUPS | F6S | https://www.f6s.com/
+STARTUPS | Y Combinator Startup School | https://www.startupschool.org/
+REGIONAL_JAPAN | Connpass | https://connpass.com/
+REGIONAL_KOREA | ONOFFMIX | https://www.onoffmix.com/
+REGIONAL_TAIWAN_SINGAPORE | ACCUPASS | https://www.accupass.com/
+REGIONAL_THAILAND | Eventpop | https://www.eventpop.me/
+REGIONAL_APAC | Peatix | https://peatix.com/
+REGIONAL_BRAZIL | Sympla | https://www.sympla.com.br/
+SOCIAL | LinkedIn Events | https://www.linkedin.com/events/
+SOCIAL | Discord | https://discord.com/
+SOCIAL | Slack | https://slack.com/
+SOCIAL | GitHub Discussions | https://github.com/
+SOCIAL | Reddit | https://www.reddit.com/
+SOCIAL | Hacker News | https://news.ycombinator.com/
+# Other sources: university tech clubs, incubators, official project chat links,
+# open RSS/Atom and iCalendar feeds, localized public event directories.
