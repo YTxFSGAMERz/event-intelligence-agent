@@ -1,0 +1,58 @@
+COMMUNITY DIRECTORY ATTRIBUTIONS
+Snapshot date: 2026-12-27
+
+Public source URLs in community_groups.txt identify the directory from which each candidate was obtained. Only public community titles, URLs, network labels and directory-level status are included; descriptions, private profiles, membership records, organizer contacts, and financial details are not included.
+
+OpenStreetMap Community Index (https://github.com/osmlab/osm-community-index)
+Modified by selecting one public link per named community and removing contact details:
+## ISC License
+
+Copyright (c) 2026, osm-community-index contributors
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+CHAOSS Open Source Communities database (https://github.com/chaoss/oscdb)
+Modified by selecting active non-CNCF community names and their website links:
+MIT License
+
+Copyright (c) 2025 CHAOSS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Awesome Tech Communities (https://github.com/MartinRosenberg/Awesome-Tech-Communities)
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Modified by retaining public community name/URL pairs only and excluding explicitly inactive, short-link and private-invite references. This upstream list may contain stale entries.
+
+WordPress Community Events dashboard (https://wordpress.github.io/wp-events-dashboard/)
+Public group names, URLs and activity categories; excluded inactive and never-met groups from imported dashboard data.
+
+Open Collective (https://developers.opencollective.com/access)
+Public project collective metadata via documented GraphQL v2 accounts query. Fiscal hosts: Open Source Collective, NumFOCUS, Open Source Europe, plus active public collectives tagged open source. A hosted collective's active financial contribution flag is not proof of current user-group events. No donations, financial transactions, member records or personal details collected.
+
+Other directory-listed information is factual public organization/chapter names and public links, not reproduced descriptions. Users should independently verify group activity and join/event rules. Directory listing does not authorize automated access; follow platform terms, robots rules and rate limits. This is a research catalogue, not a live poll list or an outreach list.
