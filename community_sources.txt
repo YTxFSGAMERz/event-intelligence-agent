@@ -102,3 +102,40 @@ SOCIAL | Reddit | https://www.reddit.com/
 SOCIAL | Hacker News | https://news.ycombinator.com/
 # Other sources: university tech clubs, incubators, official project chat links,
 # open RSS/Atom and iCalendar feeds, localized public event directories.
+
+# Additional public community directories discovered during the large-scale catalogue research.
+CHAPTER_DIRECTORY | Databricks User Groups | https://usergroups.databricks.com/
+CHAPTER_DIRECTORY | Unreal Engine Communities | https://communities.unrealengine.com/
+CHAPTER_DIRECTORY | UiPath Community | https://community.uipath.com/
+CHAPTER_DIRECTORY | OutSystems User Groups | https://usergroups.outsystems.com/
+CHAPTER_DIRECTORY | MuleSoft Meetups | https://meetups.mulesoft.com/
+CHAPTER_DIRECTORY | LF Online Community | https://community.linuxfoundation.org/
+CHAPTER_DIRECTORY | Copado User Groups | https://usergroups.copado.com/
+CHAPTER_DIRECTORY | Java User Groups | https://dev.java/community/jugs/
+CHAPTER_DIRECTORY | AWS Student Builder Groups | https://builder.aws.com/community/student-builder-groups
+CHAPTER_DIRECTORY | Global AI chapter directory | https://globalai.community/chapters
+CHAPTER_DIRECTORY | OWASP public chapter data | https://github.com/OWASP/owasp.github.io/blob/main/_data/chapters.json
+CHAPTER_DIRECTORY | Security BSides chapters | https://bsides.org/chapters/
+CHAPTER_DIRECTORY | WordPress groups | https://events.wordpress.org/group/
+CHAPTER_DIRECTORY | WordPress Community Events dashboard | https://wordpress.github.io/wp-events-dashboard/
+CHAPTER_DIRECTORY | W3C community groups | https://www.w3.org/community/groups/
+CHAPTER_DIRECTORY | PyLadies chapter directory | https://pyladies.com/locations/
+CHAPTER_DIRECTORY | Hackerspaces Wiki | https://wiki.hackerspaces.org/List_of_Hacker_Spaces
+CHAPTER_DIRECTORY | SpaceAPI directory | https://spaceapi.io/directory/
+CHAPTER_DIRECTORY | Zulip opt-in public communities | https://community.zulip.com/communities/
+CHAPTER_DIRECTORY | OSM Community Index | https://github.com/osmlab/osm-community-index
+CHAPTER_DIRECTORY | CHAOSS Open Source Communities | https://chaoss.github.io/oscdb/communities/index.html
+CHAPTER_DIRECTORY | Awesome Tech Communities | https://github.com/MartinRosenberg/Awesome-Tech-Communities
+CHAPTER_DIRECTORY | IEEE Computer Society chapters | https://www.computer.org/communities/find-a-chapter
+CHAPTER_DIRECTORY | ACM-W chapters | https://women.acm.org/chapters/chapter-map/
+CHAPTER_DIRECTORY | Internet Society chapters | https://www.internetsociety.org/chapters/
+CHAPTER_DIRECTORY | AI Events Calendar | https://luma.com/AI-Calendar
+CHAPTER_DIRECTORY | GitHub Education | https://github.com/education/students
+OPEN_SOURCE | Open Source Collective | https://opencollective.com/opensource
+OPEN_SOURCE | Open Source Europe | https://opencollective.com/europe
+OPEN_SOURCE | NumFOCUS | https://opencollective.com/numfocus
+OPEN_SOURCE | Open Collective documented API | https://developers.opencollective.com/access
+OPEN_SOURCE | Discourse Discover | https://discover.discourse.com/
+# Individual community listings: community_groups.txt (10,124 distinct public URLs).
+# Includes 3,158 publicly listed open source project collectives, not verified event organizers.
+# Licensing and source notices: community_directory_attribution.txt.
