@@ -1,0 +1,89 @@
+# Classified community directory — 2026-12-28; see README.md for definitions.
+# country_code | city | network_id | community | url | technical_subfields | availability | geography_evidence | availability_evidence | topic_evidence | source_id | status_id
+UNKNOWN | Unknown | N25 | Mopidy | https://mopidy.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | mslicer | https://mslicer.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | MX MOTION | https://mxmotion.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | napari | https://napari.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | narayana | https://narayana.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Network Stack Tester | https://nitk-nest.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Neuroinformatics Unit | https://neuroinformatics.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | nexus-dm | https://nexus-dm.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | NixOS Asia Community | https://nixos.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Nostr NIPs Discussion | https://nips.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | ns-3 | https://ns-3.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | nutriverse | https://nutriverse.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | NWN | https://nwn.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | OCaml | https://ocaml.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | oeiuwq | https://oeiuwq.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Ogre3D | https://ogre3d.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Open Nexus Group | https://onx.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Open Source Robotics Foundation | https://openrobotics.zulipchat.com | Open source/Research; Hardware/IoT/Robotics | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | OpenLLaMA | https://openllama.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | OpenSCD | https://openscd.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | OPS4J | https://ops4j.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | orcasound | https://orcasound.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Organic Maps | https://organicmaps.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | OSDC | https://osdc.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | OSLC Open Project | https://oslc.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Owi | https://owi.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Oxbow Community | https://oxbow.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | p4lang | https://p4lang.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Palaeoverse | https://palaeoverse.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Pijul | https://pijul.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Plataforma Solar de Almería | https://psa.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Polyphony + polyproto | https://polyphony.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | prog-lang-sys-ja | https://prog-lang-sys-ja.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Programming and other Language-s | https://language.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | progred | https://progred.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Project Abundance | https://abundance.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | projectnessie | https://project-nessie.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Quarkus | https://quarkusio.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Raku | https://raku.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Rebol | https://rebol.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | RecapTime.dev | https://recaptime-dev.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Reign | https://reign.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Reticulum | https://reticulum.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | river | https://river-compositor.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | RmlUi | https://rmlui.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Roc | https://roc.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | RSE | https://rse.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | rtckit | https://rtckit.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Rush Stack | https://rushstack.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Rust Cryptography Interest Group | https://rcig.zulipchat.com | Open source/Research; Cybersecurity; Programming languages | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Rust for Linux | https://rust-for-linux.zulipchat.com | Open source/Research; Programming languages; Desktop/OS | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Rust-SciComp | https://rust-scicomp.zulipchat.com | Open source/Research; Programming languages | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | RustCrypto | https://rustcrypto.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | sagemath | https://sagemath.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | salsa | https://salsa.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Sandstorm | https://sandstorm.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Shamrock | https://shamrock-code.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Shrimple Technologies | https://shrimple.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | SML | https://standardml.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | snapatac2 | https://snapatac2.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | SPLS | https://spls.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | str0m | https://str0m.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Submitty | https://submitty.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Symbolica | https://reform.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Tau of Unix | https://tauofunix.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Teamtype | https://teamtype.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | TermApps | https://termapps.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | The Brass Language | https://brass.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | The LCR song format | https://lcr4songs.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | The Rocq Prover | https://rocq-prover.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Transport Data Commons | https://transport-data.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Trippy | https://trippy.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Ubuntu India | https://ubuntu-in.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | user.tax | https://user-tax.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | vCon Open Forum | https://vconopenforum.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Veloren | https://veloren.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Veraison | https://veraison.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Verum language | https://verum-lang.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Vismut | https://vismut.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | VIVA+ Human Body Models | https://vivaplus.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Web Origami | https://weborigami.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Why3 | https://why3.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Wikimedia | https://wikimedia.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | Wild Linker | https://wild.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | xonsh community | https://xonsh.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | youtrackdb | https://youtrackdb.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
+UNKNOWN | Unknown | N25 | වර්ඩ්ප්‍රෙස් ලංකා | https://wplk.zulipchat.com | Open source/Research | online_community | unknown | zulip_public_community | network+title | S08 | D03
